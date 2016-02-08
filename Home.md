@@ -1,1 +1,1 @@
-Welcome to the w80 wiki!
+A collection of 80 character wide frontend dev snippets. 
